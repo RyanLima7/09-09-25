@@ -1,0 +1,12 @@
+article{
+    width: 419x;
+    height: 350px;
+
+    display: flex;
+    border: 1px solid black;
+}
+
+img{
+    width: 5px;
+    height: 5px;
+}
